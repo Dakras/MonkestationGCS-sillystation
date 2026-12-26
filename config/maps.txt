@@ -85,3 +85,7 @@ endmap
 map oshan
 	votable
 endmap
+
+map sillystation
+default
+endmap
